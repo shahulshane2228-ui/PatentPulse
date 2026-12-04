@@ -1,0 +1,25 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Users\\admin\\.jdk\\jdk-25.0.5.1",
+            "default": true
+        }
+    ],
+    "terminal.integrated.env.windows": {
+        "JAVA_HOME": "C:\\Users\\admin\\.jdk\\jdk-25.0.5.1",
+        "PATH": "C:\\Users\\admin\\.jdk\\jdk-25.0.5.1\\bin;${env:PATH}"
+    },
+    "maven.terminal.useJavaHome": true,
+    "maven.terminal.customEnv": [
+        {
+            "environmentVariable": "JAVA_HOME",
+            "value": "C:\\Users\\admin\\.jdk\\jdk-25.0.5.1"
+        },
+        {
+            "environmentVariable": "PATH",
+            "value": "C:\\Users\\admin\\.jdk\\jdk-25.0.5.1\\bin;${env:PATH}"
+        }
+    ]
+}
